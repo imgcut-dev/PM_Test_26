@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pmtest26-qy1o.vercel.app/sitemap.xml

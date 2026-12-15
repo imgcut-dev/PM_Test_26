@@ -72,7 +72,7 @@ if (existsSync(out)) {
 }
 mkdirSync(join(out, 'products'), {recursive:true});
 cpSync(join(root, 'assets'), join(out, 'assets'), {recursive:true});
-const staticFiles = ['shop.css', 'shop.js', 'routine-demo.js', 'sitemap.xml'];
+const staticFiles = ['shop.css', 'shop.js', 'routine-demo.js', 'sitemap.xml', 'robots.txt'];
 // Search Console HTML verification files belong beside sitemap.xml.
 for (const entry of readdirSync(root, {withFileTypes:true})) {
   if (entry.isFile() && /^google[a-z0-9]+\.html$/i.test(entry.name)) staticFiles.push(entry.name);

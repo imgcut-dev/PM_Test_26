@@ -118,3 +118,5 @@ footer { background:#f2e9e4; }
  .detail-order { flex-direction:column; align-items:stretch; }
  .companion h2,.detail-faq h2 { margin-bottom:0; }
 }
+
+.footer-info{max-width:520px;font-size:13px;line-height:1.6}.footer-info p{margin-top:6px}.footer-info a{text-decoration:underline}

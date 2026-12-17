@@ -1,7 +1,12 @@
 <!doctype html>
 <html lang="ko">
 <head>
-<!-- 여기에 GTM의 head용 코드를 붙여 넣어요 -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TXPTP2DF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {{metadata}}
@@ -10,7 +15,7 @@
 {{scripts}}
 </head>
 <body{{bodyAttributes}}>
-<!-- 여기에 GTM의 body용 코드를 붙여 넣어요 -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TXPTP2DF" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="top">교육용 모의 스토어 · 실제 주문·결제 없음</div>
 <header class="head" id="top"><div class="wrap head-inner">
   <a class="brand" href="{{homeLink}}" aria-label="AIMtoLUV 홈">AIM<span>to</span>LUV</a>
